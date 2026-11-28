@@ -14,7 +14,7 @@ ninja.data = [{
           description: "",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/assets/pdf/HigdonCVSep26.pdf";
+            window.location.href = "/assets/pdf/Higdon_CV_Nov_26.pdf";
           },
         },{id: "nav-publications",
           title: "publications",
