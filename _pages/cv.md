@@ -1,6 +1,6 @@
 ---
 layout: cv
-permalink: assets/pdf/HigdonCVSep26.pdf
+permalink: assets/pdf/Higdon_CV_Nov_26.pdf
 title: CV
 nav: true
 nav_order: 2
