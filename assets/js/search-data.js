@@ -42,11 +42,11 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-my-second-co-authored-paper-with-dr-david-giancaspro-has-just-been-published-in-studies-in-hispanic-and-lusophone-linguistics-we-analyzed-heritage-speakers-producition-and-comprhension-of-person-morphology-across-the-present-perfect-and-preterite-tenses-finding-that-the-frequency-of-a-given-tense-modulates-participants-person-morphology-comprehension-and-production-check-out-the-paper-here",
-          title: 'My second co-authored paper with Dr. David Giancaspro has just been published in...',
-          description: "",
-          section: "News",},{id: "news-i-just-attended-the-college-of-liberal-arts-and-sciences-clas-graduate-ta-awards-ceremony-where-i-was-honored-as-a-graduate-ta-of-the-year-each-year-clas-selects-only-20-of-the-best-tas-across-all-of-the-college-of-liberal-arts-and-sciences-and-i-am-very-appreciative-that-my-dedication-to-teaching-excellence-has-been-recognized-special-thanks-to-dr-jennifer-wooten-for-the-excellent-teaching-training-and-guidance-that-she-has-provided-me-over-the-years",
+            },},{id: "news-i-just-attended-the-college-of-liberal-arts-and-sciences-clas-graduate-ta-awards-ceremony-where-i-was-honored-as-a-graduate-ta-of-the-year-each-year-clas-selects-only-20-of-the-best-tas-across-all-of-the-college-of-liberal-arts-and-sciences-and-i-am-very-appreciative-that-my-dedication-to-teaching-excellence-has-been-recognized-special-thanks-to-dr-jennifer-wooten-for-the-excellent-teaching-training-and-guidance-that-she-has-provided-me-over-the-years",
           title: 'I just attended the College of Liberal Arts and Sciences (CLAS) Graduate TA...',
+          description: "",
+          section: "News",},{id: "news-i-just-presented-my-poster-at-quasy-at-syntaxfest-my-research-conducted-with-dr-zoey-liu-and-ma-valeria-pagliai-used-computational-methods-to-analyze-spanish-english-code-switching-in-three-bilingual-corpora-feel-free-to-check-out-our-proceedings-paper-to-learn-more",
+          title: 'I just presented my poster at QUASY at SyntaxFest! My research, conducted with...',
           description: "",
           section: "News",},{id: "news-i-just-presented-my-poster-at-quasy-at-syntaxfest-my-research-conducted-with-dr-zoey-liu-and-ma-valeria-pagliai-used-computational-methods-to-analyze-spanish-english-code-switching-in-three-bilingual-corpora-feel-free-to-check-out-our-proceedings-paper-to-learn-more",
           title: 'I just presented my poster at QUASY at SyntaxFest! My research, conducted with...',
