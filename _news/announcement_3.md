@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2025-09-07 07:59:00-0400
+date: 2026-10-20 07:59:00-0400
 inline: true
 related_posts: false
 ---
 
-[New publication](https://revistes.uab.cat/isogloss/article/view/v11-n4-treadway-higdon-valdeskroff)! The paper that I have co-written with [MA Hannah Treadway](https://hannahtreadway.github.io/) and [Dr. Jorge Valdés Kroff](https://people.clas.ufl.edu/jvaldeskroff/) is officially published. We examined how L2 Spanish learners process light verb code switches, such as _hice drink the coffee._, that are uncommon in Florida to investigate how passive exposure to Spanish-English code-switching may affect their processing of light verb code switches. Special thanks to Hannah for welcoming me onto this project!
+If you are going to be at Bilingualism Forum 2026, you should check out my poster entitled "Spanish heritage speakers' processing and judgments of Spanish psychological verbs". My poster presents pilot data from two of my dissertation tasks, the aural Grammaticality Judgment Task and the Self-Paced Listening Task. Special thanks to Dr. Jorge Valdés Kroff for presenting my poster on my behalf! If you have any questions about the poster, please feel free to [email me](mailto:j.higdon@ufl.edu)!
