@@ -1,8 +1,7 @@
 ---
 layout: post
-date: 2025-04-09 14:00:00-0400
+date: 2026-04-19 14:00:00-0400
 inline: true
 related_posts: false
 ---
-I just attended the College of Liberal Arts and Sciences (CLAS) Graduate TA Awards Ceremony where I was honored as a Graduate TA of the Year. Each year, CLAS selects only 20 of the best TAs across all of the College of Liberal Arts and Sciences, and I am very appreciative that my dedication to teaching excellence has been recognized! Special thanks to [Dr. Jennifer Wooten](https://spanishandportuguese.ufl.edu/focus-on-faculty/) for the excellent teaching training and guidance that she has provided me over the years.  
-
+I am honored to have received the [Whitney Koonce Memorial Award](https://spanishandportuguese.ufl.edu/remembering-whitney-koonce/), a memorial award awarded to a graduate student that has demonstrated tenacity and kindness during their time at the University of Florida, at the Spanish and Portuguese Studies Awards ceremony! I am incredibly appreciative of the Koonce family's generosity and my department for awarding me such a prestigious award!
